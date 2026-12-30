@@ -1,0 +1,6 @@
+warning: /home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/plato-chess-room/crates/room-core/Cargo.toml: unused manifest key: lints
+warning: /home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/tiny-chess-agent/crates/agent-core/Cargo.toml: unused manifest key: lints
+warning: /home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/tiny-chess-agent/Cargo.toml: unused manifest key: workspace.lints
+warning: /home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/tiny-chess-agent/crates/agent-host/Cargo.toml: unused manifest key: lints
+error: package `tiny-chess-agent-host v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/tiny-chess-agent/crates/agent-host)` cannot be built because it requires rustc 1.77 or newer, while the currently active rustc version is 1.70.0
+

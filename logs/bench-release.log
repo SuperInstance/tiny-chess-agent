@@ -1,0 +1,14 @@
+mode exact
+games 20
+plies 3351
+total-ms 41
+ms-per-game 2.075
+plies-per-second 80746.5
+weights c47ffc66520c2b3857c52b3556e126f656b3400ae84be046a74e7c122a2720e8
+mode ternary
+games 20
+plies 2944
+total-ms 45
+ms-per-game 2.295
+plies-per-second 64144.8
+weights c47ffc66520c2b3857c52b3556e126f656b3400ae84be046a74e7c122a2720e8

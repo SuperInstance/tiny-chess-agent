@@ -1,0 +1,21 @@
+cargo lock packages:
+name = "chess-core"
+name = "plato-room-core"
+name = "ternary-engine"
+name = "tiny-chess-agent-core"
+name = "tiny-chess-agent-host"
+
+cargo tree:
+tiny-chess-agent-core v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/tiny-chess-agent/crates/agent-core)
+├── chess-core v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/chess-plato/chess-core)
+├── plato-room-core v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/plato-chess-room/crates/room-core)
+│   └── chess-core v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/chess-plato/chess-core)
+└── ternary-engine v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/ternary-engine)
+[dev-dependencies]
+├── chess-core v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/chess-plato/chess-core)
+└── plato-room-core v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/plato-chess-room/crates/room-core) (*)
+
+tiny-chess-agent-host v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/tiny-chess-agent/crates/agent-host)
+├── chess-core v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/chess-plato/chess-core)
+├── plato-room-core v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/plato-chess-room/crates/room-core) (*)
+└── tiny-chess-agent-core v0.1.0 (/home/proart/projects/tripartite-lfm/.research-cache/distributed-edge/tiny-chess-agent/crates/agent-core) (*)

@@ -1,0 +1,9 @@
+seed-pair differing-plies (exact mode)
+seeds 1 vs 2: 126 of 200 plies differ
+seeds 1 vs 7: 108 of 200 plies differ
+seeds 7 vs 42: 52 of 171 plies differ
+
+distinct transcripts over 24 seeds (exact):
+24
+distinct transcripts over 24 seeds (ternary):
+24

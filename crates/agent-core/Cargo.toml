@@ -1,0 +1,28 @@
+[package]
+name = "tiny-chess-agent-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Shared-weight tiny chess policy and reason agent: one integer weight matrix with a canonical SHA-256 digest, a fixed-size i16 feature view, a deterministic argmax policy, a compact template reason grammar and room-compatible salted reason commitments."
+readme = "README.md"
+keywords = ["chess", "agent", "deterministic", "reasoning", "fixed-point"]
+categories = ["algorithms", "game-play"]
+
+[lib]
+name = "tiny_chess_agent_core"
+path = "src/lib.rs"
+
+[dependencies]
+chess-core = { path = "../../../../chess-plato/chess-core" }
+plato-room-core = { path = "../../../plato-chess-room/crates/room-core" }
+ternary-engine = { path = "../../../ternary-engine" }
+
+# The integration tests reach for the same two path crates directly, so that a
+# commitment can be checked against the room-core implementation itself.
+[dev-dependencies]
+chess-core = { path = "../../../../chess-plato/chess-core" }
+plato-room-core = { path = "../../../plato-chess-room/crates/room-core" }
+
+[lints]
+workspace = true

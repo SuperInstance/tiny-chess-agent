@@ -1,0 +1,34 @@
+[package]
+name = "tiny-chess-agent-host"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Host binaries for the tiny chess agent: play a deterministic self-play game, emit a JSONL dataset of positions, legal moves, scores, chosen moves and reasons, and measure the game-time budget."
+readme = "README.md"
+keywords = ["chess", "agent", "cli", "dataset"]
+categories = ["command-line-utilities"]
+
+[lib]
+name = "tiny_chess_agent_host"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tiny-chess-play"
+path = "src/bin/tiny-chess-play.rs"
+
+[[bin]]
+name = "tiny-chess-dataset"
+path = "src/bin/tiny-chess-dataset.rs"
+
+[[bin]]
+name = "tiny-chess-bench"
+path = "src/bin/tiny-chess-bench.rs"
+
+[dependencies]
+tiny-chess-agent-core = { path = "../agent-core" }
+chess-core = { path = "../../../../chess-plato/chess-core" }
+plato-room-core = { path = "../../../plato-chess-room/crates/room-core" }
+
+[lints]
+workspace = true
