@@ -5,17 +5,23 @@ version = 3
 [[package]]
 name = "chess-core"
 version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "47537663249765c6d684d9678883a3d48f9324cd434b224ee1f4116e6c6e7c65"
 
 [[package]]
 name = "plato-room-core"
 version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "da826692ee5857774388621dcb55d28077dde26090f1b55860c0324dc28404da"
 dependencies = [
  "chess-core",
 ]
 
 [[package]]
-name = "ternary-engine"
+name = "ternary-engine-q32"
 version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "81ace589bce57af06686f1f50e36e07b267a3c55d19a3f306b0190f1025944ac"
 
 [[package]]
 name = "tiny-chess-agent-core"
@@ -23,7 +29,7 @@ version = "0.1.0"
 dependencies = [
  "chess-core",
  "plato-room-core",
- "ternary-engine",
+ "ternary-engine-q32",
 ]
 
 [[package]]

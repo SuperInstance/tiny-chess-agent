@@ -27,8 +27,8 @@ path = "src/bin/tiny-chess-bench.rs"
 
 [dependencies]
 tiny-chess-agent-core = { path = "../agent-core" }
-chess-core = { path = "../../../../chess-plato/chess-core" }
-plato-room-core = { path = "../../../plato-chess-room/crates/room-core" }
+chess-core = "0.1"
+plato-room-core = "0.1"
 
 [lints]
 workspace = true

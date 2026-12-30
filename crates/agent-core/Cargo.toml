@@ -14,15 +14,15 @@ name = "tiny_chess_agent_core"
 path = "src/lib.rs"
 
 [dependencies]
-chess-core = { path = "../../../../chess-plato/chess-core" }
-plato-room-core = { path = "../../../plato-chess-room/crates/room-core" }
-ternary-engine = { path = "../../../ternary-engine" }
+chess-core = "0.1"
+plato-room-core = "0.1"
+ternary-engine = { package = "ternary-engine-q32", version = "0.1" }
 
 # The integration tests reach for the same two path crates directly, so that a
 # commitment can be checked against the room-core implementation itself.
 [dev-dependencies]
-chess-core = { path = "../../../../chess-plato/chess-core" }
-plato-room-core = { path = "../../../plato-chess-room/crates/room-core" }
+chess-core = "0.1"
+plato-room-core = "0.1"
 
 [lints]
 workspace = true
